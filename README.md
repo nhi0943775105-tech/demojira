@@ -1,0 +1,2 @@
+# demojira
+thuc hanh github
